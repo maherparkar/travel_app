@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DB44B76A2E93EACC0087E3BC /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = DB44B7692E93EACC0087E3BC /* SDWebImageSwiftUI */; };
+		DB44B76C2E93EAD80087E3BC /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = DB44B76B2E93EAD80087E3BC /* SDWebImageSwiftUI */; };
+		DBBF73BD2E93E08300BCBDE6 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = DBBF73BC2E93E08300BCBDE6 /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		DBBF73652E92AC8000BCBDE6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +71,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DBBF73BD2E93E08300BCBDE6 /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +79,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DB44B76A2E93EACC0087E3BC /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +87,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DB44B76C2E93EAD80087E3BC /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +134,7 @@
 			);
 			name = travel_app;
 			packageProductDependencies = (
+				DBBF73BC2E93E08300BCBDE6 /* SDWebImageSwiftUI */,
 			);
 			productName = travel_app;
 			productReference = DBBF734D2E92AC7E00BCBDE6 /* travel_app.app */;
@@ -148,6 +158,7 @@
 			);
 			name = travel_appTests;
 			packageProductDependencies = (
+				DB44B7692E93EACC0087E3BC /* SDWebImageSwiftUI */,
 			);
 			productName = travel_appTests;
 			productReference = DBBF73642E92AC8000BCBDE6 /* travel_appTests.xctest */;
@@ -171,6 +182,7 @@
 			);
 			name = travel_appUITests;
 			packageProductDependencies = (
+				DB44B76B2E93EAD80087E3BC /* SDWebImageSwiftUI */,
 			);
 			productName = travel_appUITests;
 			productReference = DBBF736E2E92AC8000BCBDE6 /* travel_appUITests.xctest */;
@@ -208,6 +220,9 @@
 			);
 			mainGroup = DBBF73442E92AC7E00BCBDE6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DBBF73BB2E93DE6D00BCBDE6 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DBBF734E2E92AC7E00BCBDE6 /* Products */;
 			projectDirPath = "";
@@ -305,7 +320,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "uts.travel-app";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mahirparkar.travel-app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -336,7 +351,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "uts.travel-app";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mahirparkar.travel-app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -575,6 +590,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DBBF73BB2E93DE6D00BCBDE6 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DB44B7692E93EACC0087E3BC /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DBBF73BB2E93DE6D00BCBDE6 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+		DB44B76B2E93EAD80087E3BC /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DBBF73BB2E93DE6D00BCBDE6 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+		DBBF73BC2E93E08300BCBDE6 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DBBF73BB2E93DE6D00BCBDE6 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DBBF73452E92AC7E00BCBDE6 /* Project object */;
 }

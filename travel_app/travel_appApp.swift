@@ -1,10 +1,3 @@
-//
-//  travel_appApp.swift
-//  travel_app
-//
-//  Created by Maher Parkar on 6/10/2025.
-//
-
 import SwiftUI
 
 @main
@@ -13,8 +6,28 @@ struct travel_appApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            TabView {
+                HomeView()
+                    .tabItem {
+                        Label("Home", systemImage: "map")
+                    }
+
+                MapView(viewModel: PlaceViewModel())
+                    .tabItem {
+                        Label("Map", systemImage: "mappin.and.ellipse")
+                    }
+
+                FavoritesView()
+                    .tabItem {
+                        Label("Favorites", systemImage: "heart")
+                    }
+
+                SettingsView()
+                    .tabItem {
+                        Label("Settings", systemImage: "gear")
+                    }
+            }
+            .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }
